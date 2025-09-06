@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "545633280546",
+    "project_id": "registro-medico-ffc41",
+    "storage_bucket": "registro-medico-ffc41.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545633280546:android:2667027a33e9490ca0207b",
+        "android_client_info": {
+          "package_name": "com.vince.hack_proj1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "545633280546-mlfchgfafhmnjogr6dvg4kh61padkbbh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-P3TugN5D8MbXLtWrw6iEmtOtZF8C6tM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "545633280546-mlfchgfafhmnjogr6dvg4kh61padkbbh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
